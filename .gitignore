@@ -1,0 +1,94 @@
+# 编译和构建产物
+target/
+build/
+*.class
+*.jar
+*.war
+*.ear
+
+# 日志文件
+*.log
+logs/
+hs_err_pid*.log
+
+# IDE配置文件
+.idea/
+.vscode/
+*.iml
+*.ipr
+*.iws
+.project
+.classpath
+.settings/
+
+# 操作系统文件
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# 临时文件
+*.tmp
+*.temp
+.cache/
+*.swp
+*~
+
+# 依赖目录
+node_modules/
+bower_components/
+
+# 配置文件（包含敏感信息）
+application-local.yml
+application-dev.yml
+config/
+!.gitkeep
+
+# 数据库文件
+*.db
+*.sqlite
+*.sqlite3
+
+# Redis持久化文件
+dump.rdb
+
+# 测试覆盖率报告
+target/site/jacoco/
+.coverage
+htmlcov/
+
+# Maven
+.mvn/
+mvnw
+mvnw.cmd
+
+# 运行时文件
+*.pid
+*.seed
+*.pid.lock
+
+# 缓存目录
+.cache/
+target/classes/
+target/test-classes/
+
+# 文档生成
+target/apidocs/
+target/docs/
+
+# Jenkins
+.jenkins/
+
+# Docker
+.dockerignore
+
+# 其他
+*.bak
+*.backup
+.recovery/
+.nyc_output/
+.parcel-cache/
+
+# Claude相关
+.claude/
+.claude-workspace/
+.claude-tasks/

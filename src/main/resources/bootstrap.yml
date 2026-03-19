@@ -1,0 +1,13 @@
+spring:
+  application:
+    name: shop-ai
+  cloud:
+    config:
+      enabled: false
+
+# 应用启动时的配置
+app:
+  startup:
+    banner: true
+    log-level: INFO
+    check-dependencies: true
